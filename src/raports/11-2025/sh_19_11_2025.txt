@@ -1,0 +1,3 @@
+Shitje {produktiShitur = "Patate", sasiaShitur = 5, cmimiNjesi = 80.0, totali = 400.0, dataShitjes = "2025-11-19"}
+Shitje {produktiShitur = "Paltixhoni", sasiaShitur = 4, cmimiNjesi = 20.0, totali = 80.0, dataShitjes = "2025-11-19"}
+Shitje {produktiShitur = "Kompiri", sasiaShitur = 2, cmimiNjesi = 30.0, totali = 60.0, dataShitjes = "2025-11-19"}

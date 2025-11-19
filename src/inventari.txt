@@ -1,0 +1,5 @@
+Produkt {emri = "Molla", kategoria = Frut, cmimi = 55.0, sasia = 15}
+Produkt {emri = "Dardha", kategoria = Frut, cmimi = 200.0, sasia = 25}
+Produkt {emri = "Speci", kategoria = Perime, cmimi = 20.0, sasia = 2}
+Produkt {emri = "Paltixhoni", kategoria = Perime, cmimi = 20.0, sasia = 15}
+Produkt {emri = "Kompiri", kategoria = Perime, cmimi = 30.0, sasia = 2}

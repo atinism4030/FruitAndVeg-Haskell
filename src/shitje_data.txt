@@ -1,0 +1,1 @@
+Shitje {produktiShitur = "Kompiri", sasiaShitur = 2, cmimiNjesi = 30.0, totali = 60.0, dataShitjes = "2025-11-19"}

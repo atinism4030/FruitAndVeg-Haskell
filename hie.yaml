@@ -1,0 +1,10 @@
+cradle:
+  direct:
+    arguments:
+      - src/Types.hs
+      - src/Product.hs
+      - src/Inventory.hs
+      - src/Sales.hs
+      - src/Persistence.hs
+      - src/Main.hs
+      - src/Report.hs
